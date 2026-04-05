@@ -1,0 +1,11 @@
+Create a new Astro project in the Folder "F:\Projects\04. My Portfolio"
+
+Color 01 will be referred to as C01 which is "#ccff00"
+
+Color scheme: Headings: "#ccff00" , Text: White , Black as the background and "#151515" where needed.
+
+Nav bar: Home, Projects, Get a quote
+
+Home Page:
+Header:
+Fullwidth background video "Intro_video.mp4" with text in a square box, the color of the box should be C01 "Hello my name is:" bold and bigger "Umer Rafaqat" outside the box under it, sub text under it "Editorial designer"
